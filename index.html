@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pra minha ex futura atual</title>
+    <style>
+        :root { --cor-amor: #ff85a1; --cor-texto: #444; --bg: #fffafa; }
+        body { 
+            margin: 0; 
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica; 
+            background-color: var(--bg); 
+            color: var(--cor-texto); 
+            display: flex; 
+            flex-direction: column; 
+            align-items: center; 
+            padding: 20px; 
+            min-height: 100vh;
+            overflow-x: hidden;
+            position: relative;
+        }
+        
+        .decoracao {
+            position: fixed;
+            color: rgba(255, 133, 161, 0.2);
+            font-size: 20px;
+            z-index: -1;
+            animation: flutuar 6s linear infinite;
+        }
+
+        @keyframes flutuar {
+            0% { transform: translateY(100vh) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(-10vh) rotate(360deg); opacity: 0; }
+        }
+
+        .header { margin-top: 30px; text-align: center; max-width: 320px; }
+        .heart-icon { font-size: 24px; color: var(--cor-amor); margin-bottom: 5px; animation: pulse 1.5s infinite; }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+
+        h1 { font-weight: 300; letter-spacing: 1px; font-size: 1.6rem; margin: 0; color: #333; }
+        .subtitulo { font-size: 1rem; margin-top: 15px; line-height: 1.5; color: #666; }
+        .chamada-fotos { font-weight: bold; color: var(--cor-amor); margin-top: 15px; display: block; }
+
+        .photo-grid { 
+            display: flex; 
+            flex-direction: column; 
+            gap: 20px; 
+            width: 100%; 
+            max-width: 300px; 
+            margin: 30px 0; 
+        }
+        .photo-card { 
+            background: white; 
+            padding: 12px 12px 30px 12px; 
+            border-radius: 2px; 
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08); 
+            transition: 0.3s;
+        }
+        .photo-card img { width: 100%; height: 280px; object-fit: cover; display: block; }
+
+        .motivos-container { 
+            background: #fff; 
+            width: 90%; 
+            max-width: 340px; 
+            padding: 20px; 
+            border-radius: 15px; 
+            box-shadow: 0 2px 15px rgba(0,0,0,0.02);
+            border: 1px solid #f9ecee;
+        }
+        h2 { font-size: 1rem; color: var(--cor-amor); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 15px; text-align: center; }
+        ul { list-style: none; padding: 0; margin: 0; }
+        li { margin-bottom: 12px; font-size: 0.95rem; display: flex; align-items: center; line-height: 1.4; }
+        li::before { content: "•"; margin-right: 10px; color: var(--cor-amor); font-weight: bold; }
+
+        .li-contador {
+            display: block;
+            background: #fff0f3;
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+            margin-top: 20px;
+            border: 1px dashed var(--cor-amor);
+        }
+        .li-contador::before { content: "" !important; }
+        #contador-texto { display: block; font-weight: bold; font-size: 1.1rem; color: var(--cor-amor); margin-top: 5px; }
+
+        .pergunta-container { margin: 40px 0; text-align: center; }
+        .botoes { display: flex; gap: 15px; justify-content: center; align-items: center; }
+        .btn-sim { 
+            background: var(--cor-amor); 
+            color: white; 
+            padding: 12px 35px; 
+            border-radius: 50px; 
+            font-weight: bold; 
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 4px 12px rgba(255, 133, 161, 0.4); 
+        }
+        .btn-nao { background: #f0f0f0; color: #888; padding: 10px 20px; border-radius: 50px; border: none; cursor: pointer; }
+
+        /* Estilo da mensagem final oculta */
+        #mensagem-final {
+            display: none;
+            text-align: center;
+            padding: 40px 20px;
+            max-width: 300px;
+            animation: fadeIn 1s ease-in;
+        }
+        #mensagem-final h2 { font-size: 1.4rem; text-transform: none; color: var(--cor-amor); }
+        
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    </style>
+</head>
+<body>
+
+    <div id="conteudo-principal">
+        <div class="decoracao" style="left:10%; animation-delay:0s;">♥️</div>
+        <div class="decoracao" style="left:80%; animation-delay:2s;">♥️</div>
+        
+        <div class="header">
+            <div class="heart-icon">♥️</div>
+            <h1>Oi, Hanna</h1>
+            <p class="subtitulo">Volta comigo por favor eu te amo muito não sei mais viver sem você</p>
+            <span class="chamada-fotos">olha como somos um casalzao:</span>
+        </div>
+
+        <div class="photo-grid">
+            <div class="photo-card" style="transform: rotate(-2deg);"><img src="foto1.png" alt="Nós"></div>
+            <div class="photo-card" style="transform: rotate(1.5deg);"><img src="foto2.png" alt="Nós"></div>
+        </div>
+
+        <div class="motivos-container">
+            <h2>Motivos pra voltar comigo:</h2>
+            <ul>
+                <li>Vai ganhar seu bolo de chocolate 🍰</li>
+                <li>Vo te dar muito amor e carinho 💞</li>
+                <li>Nunca mais vamo terminar 🙏</li>
+                <li class="li-contador">Estariamos juntos a:<span id="contador-texto">...</span></li>
+            </ul>
+        </div>
+
+        <div class="pergunta-container">
+            <p>Quer voltar comigo?</p>
+            <div class="botoes">
+                <button class="btn-sim" onclick="aceitou()">SIM</button>
+                <button class="btn-nao" id="btnNao" onmouseover="foge()">Não</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="mensagem-final">
+        <div class="heart-icon" style="font-size: 50px;">♥️</div>
+        <h2>obrigado por me dar uma nova oportunidade de te fazer feliz eu te amo mto prometo que nao vai se arrepender (ja voltamo hahaha)</h2>
+        <p>bipando meu biriri...</p>
+    </div>
+
+    <script>
+        function foge() {
+            const btnNao = document.getElementById('btnNao');
+            btnNao.style.position = 'absolute';
+            btnNao.style.left = Math.random() * (window.innerWidth - 100) + 'px';
+            btnNao.style.top = Math.random() * (window.innerHeight - 50) + 'px';
+        }
+
+        function atualizarContador() {
+            const dataInicio = new Date('2025-11-07T00:00:00');
+            const agora = new Date();
+            let meses = (agora.getFullYear() - dataInicio.getFullYear()) * 12 + (agora.getMonth() - dataInicio.getMonth());
+            let dataTemp = new Date(dataInicio);
+            dataTemp.setMonth(dataTemp.getMonth() + meses);
+            if (dataTemp > agora) { meses--; dataTemp = new Date(dataInicio); dataTemp.setMonth(dataTemp.getMonth() + meses); }
+            const diff = agora - dataTemp;
+            const dias = Math.floor(diff / 86400000);
+            const horas = Math.floor((diff % 86400000) / 3600000);
+            document.getElementById('contador-texto').innerText = `${meses} meses, ${dias} dias e ${horas} horas`;
+        }
+
+        function aceitou() {
+            // Esconde o conteúdo e mostra a mensagem
+            document.getElementById('conteudo-principal').style.display = 'none';
+            document.getElementById('mensagem-final').style.display = 'block';
+            
+            // Redireciona para o WhatsApp após 4 segundos para ela ler a mensagem primeiro
+            setTimeout(() => {
+                window.location.href = "https://wa.me/5512992609929?text=voltamo+hahahahahahhahahahahaha!+❤️";
+            }, 4000);
+        }
+
+        atualizarContador();
+        setInterval(atualizarContador, 3600000);
+    </script>
+</body>
+</html>
